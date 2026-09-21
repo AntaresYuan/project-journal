@@ -1,0 +1,299 @@
+{
+  "slug": "productx",
+  "name": "ProductX",
+  "desc": "AI招聘产品 ProductX 的多线工作:监控体系、画像迭代、Oncall、岗位分类、优缺点标签",
+  "created_at": "2026-06-01T00:00:00+08:00",
+  "status": "active",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "todo",
+      "title": "精评/岗位分类知识(原「推荐效果优化」)",
+      "status": "active",
+      "parent_id": 19,
+      "created_at": "2026-06-24T00:00:00+08:00"
+    },
+    {
+      "id": 2,
+      "type": "todo",
+      "title": "长期链路监控",
+      "status": "active",
+      "parent_id": 27,
+      "created_at": "2026-07-24T00:00:00+08:00"
+    },
+    {
+      "id": 3,
+      "type": "todo",
+      "title": "自迭代岗位画像灰度",
+      "status": "done",
+      "parent_id": 17,
+      "created_at": "2026-07-10T00:00:00+08:00"
+    },
+    {
+      "id": 4,
+      "type": "todo",
+      "title": "Oncall Skill",
+      "status": "done",
+      "parent_id": 26,
+      "created_at": "2026-07-08T00:00:00+08:00"
+    },
+    {
+      "id": 5,
+      "type": "todo",
+      "title": "岗位分类知识优化",
+      "status": "dropped",
+      "parent_id": null,
+      "created_at": "2026-06-15T00:00:00+08:00"
+    },
+    {
+      "id": 6,
+      "type": "todo",
+      "title": "优缺点标签prompt迭代",
+      "status": "active",
+      "parent_id": 21,
+      "created_at": "2026-07-24T00:00:00+08:00"
+    },
+    {
+      "id": 7,
+      "type": "todo",
+      "title": "prompt封装",
+      "status": "done",
+      "parent_id": 26,
+      "created_at": "2026-07-31T19:31:22+08:00"
+    },
+    {
+      "id": 8,
+      "type": "objective",
+      "title": "ProductX:升级为 Agentic 招聘工作台,覆盖好招聘核心场景,(中国大陆地区)TA 渗透率50%,HM 渗透率10%",
+      "status": "active",
+      "parent_id": null,
+      "created_at": "2026-08-10T15:20:36+08:00"
+    },
+    {
+      "id": 9,
+      "type": "kr",
+      "title": "KR5: 推荐效果优化:做好反馈回流,保证 badcase 持续收敛(降至 x% 以下),离线 GT 召回率 65%+",
+      "status": "active",
+      "parent_id": 8,
+      "created_at": "2026-08-10T15:56:26+08:00"
+    },
+    {
+      "id": 10,
+      "type": "todo",
+      "title": "如何度量",
+      "status": "active",
+      "parent_id": 9,
+      "created_at": "2026-08-10T15:56:26+08:00"
+    },
+    {
+      "id": 11,
+      "type": "todo",
+      "title": "如何优化",
+      "status": "active",
+      "parent_id": 9,
+      "created_at": "2026-08-10T15:56:27+08:00"
+    },
+    {
+      "id": 12,
+      "type": "todo",
+      "title": "画像",
+      "status": "active",
+      "parent_id": 11,
+      "created_at": "2026-08-10T15:56:50+08:00"
+    },
+    {
+      "id": 13,
+      "type": "todo",
+      "title": "推荐链路",
+      "status": "active",
+      "parent_id": 11,
+      "created_at": "2026-08-10T15:56:50+08:00"
+    },
+    {
+      "id": 14,
+      "type": "todo",
+      "title": "收集反馈",
+      "status": "active",
+      "parent_id": 11,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 15,
+      "type": "todo",
+      "title": "新岗位创建画像的场景",
+      "status": "active",
+      "parent_id": 12,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 16,
+      "type": "todo",
+      "title": "基于简历反馈的追问",
+      "status": "active",
+      "parent_id": 12,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 17,
+      "type": "todo",
+      "title": "离线自迭代",
+      "status": "active",
+      "parent_id": 12,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 18,
+      "type": "todo",
+      "title": "召回",
+      "status": "active",
+      "parent_id": 13,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 19,
+      "type": "todo",
+      "title": "精评(自迭代)",
+      "status": "active",
+      "parent_id": 13,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 20,
+      "type": "todo",
+      "title": "排序(引入偏好,方案待定)",
+      "status": "active",
+      "parent_id": 13,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 21,
+      "type": "todo",
+      "title": "标签",
+      "status": "active",
+      "parent_id": 14,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 22,
+      "type": "todo",
+      "title": "引入 TA 提供更高质量的标注数据",
+      "status": "active",
+      "parent_id": 14,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 23,
+      "type": "todo",
+      "title": "就着标注诉求,引入 TA 提供经验",
+      "status": "active",
+      "parent_id": 10,
+      "created_at": "2026-08-10T15:56:51+08:00"
+    },
+    {
+      "id": 24,
+      "type": "kr",
+      "title": "KR1: Agentic 版本:支持核心场景迁移、稳定可用且有持续的评测&效果监控能力,用户侧体验顺畅。",
+      "status": "active",
+      "parent_id": 8,
+      "created_at": "2026-08-10T16:38:08+08:00"
+    },
+    {
+      "id": 25,
+      "type": "todo",
+      "title": "核心场景迁移",
+      "status": "active",
+      "parent_id": 24,
+      "created_at": "2026-08-10T16:38:14+08:00"
+    },
+    {
+      "id": 26,
+      "type": "todo",
+      "title": "新增能力和场景",
+      "status": "active",
+      "parent_id": 24,
+      "created_at": "2026-08-10T16:38:14+08:00"
+    },
+    {
+      "id": 27,
+      "type": "todo",
+      "title": "测评",
+      "status": "active",
+      "parent_id": 24,
+      "created_at": "2026-08-10T16:38:14+08:00"
+    },
+    {
+      "id": 28,
+      "type": "todo",
+      "title": "专家工作台迁移(TA标注快推简历数据,用于更好撰写岗位画像)",
+      "status": "active",
+      "parent_id": 25,
+      "created_at": "2026-08-07T00:00:00+08:00"
+    },
+    {
+      "id": 29,
+      "type": "todo",
+      "title": "答疑效果优化:线上数据沉淀FAQ skill",
+      "status": "active",
+      "parent_id": 26,
+      "created_at": "2026-08-10T20:22:10+08:00"
+    },
+    {
+      "id": 30,
+      "type": "todo",
+      "title": "去除重复推荐",
+      "status": "active",
+      "parent_id": 26,
+      "created_at": "2026-08-10T00:00:00+08:00"
+    },
+    {
+      "id": 31,
+      "type": "todo",
+      "title": "用户调研",
+      "status": "active",
+      "parent_id": null,
+      "created_at": "2026-08-10T00:00:00+08:00"
+    },
+    {
+      "id": 32,
+      "type": "todo",
+      "title": "竞品调研:CompetitorA",
+      "status": "active",
+      "parent_id": null,
+      "created_at": "2026-08-14T21:10:18+08:00"
+    },
+    {
+      "id": 33,
+      "type": "todo",
+      "title": "调研:用户如何使用其他 AI(对标 CompetitorB)",
+      "status": "active",
+      "parent_id": null,
+      "created_at": "2026-08-14T21:10:18+08:00"
+    },
+    {
+      "id": 34,
+      "type": "todo",
+      "title": "岗位画像质量自查方案",
+      "status": "active",
+      "parent_id": 12,
+      "created_at": "2026-08-14T21:30:25+08:00"
+    },
+    {
+      "id": 35,
+      "type": "todo",
+      "title": "内部人才流动平台匿名简历接入",
+      "status": "active",
+      "parent_id": 26,
+      "created_at": "2026-08-18T00:00:00+08:00"
+    },
+    {
+      "id": 36,
+      "type": "todo",
+      "title": "低通过率触达用户,用户介入更新画像",
+      "status": "active",
+      "parent_id": 12,
+      "created_at": "2026-09-10T00:00:00+08:00"
+    }
+  ],
+  "next_id": 37,
+  "schema": 2
+}

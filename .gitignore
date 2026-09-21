@@ -1,0 +1,6 @@
+# 脱敏脚本含敏感映射，永不上传
+desensitize*.py
+# 本地环境/缓存
+__pycache__/
+*.pyc
+.DS_Store
